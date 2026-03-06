@@ -431,3 +431,4 @@ Key constants that define the gameplay, found in `main.py` and can be modified:
 You can adjust these values at the top of `main.py` to customize gameplay difficulty, physics, and visual layout. LED matrix frames can be customized in `game_frames.h` by modifying the 8x13 arrays.# jump-game
 # jump-game
 # jump-game
+# jump-game
